@@ -1,0 +1,17 @@
+2026/01/07 12:45:57 [notice] 1#1: using the "epoll" event method
+2026/01/07 12:45:57 [notice] 1#1: nginx/1.29.4
+2026/01/07 12:45:57 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/01/07 12:45:57 [notice] 1#1: OS: Linux 6.5.11-linuxkit
+2026/01/07 12:45:57 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/01/07 12:45:57 [notice] 1#1: start worker processes
+2026/01/07 12:45:57 [notice] 1#1: start worker process 22
+2026/01/07 12:45:57 [notice] 1#1: start worker process 23
+2026/01/07 12:45:57 [notice] 1#1: start worker process 24
+2026/01/07 12:45:57 [notice] 1#1: start worker process 25
+2026/01/07 12:45:57 [notice] 1#1: start worker process 26
+2026/01/07 12:45:57 [notice] 1#1: start worker process 27
+2026/01/07 12:45:57 [notice] 1#1: start worker process 28
+2026/01/07 12:45:57 [notice] 1#1: start worker process 29
+2026/01/07 12:47:04 [error] 23#23: *2 open() "/usr/share/nginx/html/notfound" failed (2: No such file or directory), client: 192.168.65.1, server: localhost, request: "GET /notfound HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/?id=935381d8-1e91-4ee0-8345-4da2733adca1&vscodeBrowserReqId=1767790016748"
+2026/01/07 12:47:29 [error] 25#25: *4 open() "/usr/share/nginx/html/notfound" failed (2: No such file or directory), client: 192.168.65.1, server: localhost, request: "GET /notfound HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2026/01/07 12:49:33 [error] 27#27: *6 open() "/usr/share/nginx/html/notfound" failed (2: No such file or directory), client: 192.168.65.1, server: localhost, request: "GET /notfound HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
